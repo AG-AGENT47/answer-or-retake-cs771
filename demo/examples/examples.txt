@@ -1,0 +1,3 @@
+cofsils_cropped.jpg	What is this?
+cofsils_cropped.jpg	What is its expiry date?
+cofsils_full.jpg	What is its expiry date?

@@ -1,0 +1,7 @@
+{
+ "holdout_ap": {
+  "selfassess": 0.5958934402658171,
+  "selfassess2": 0.7364256160417125
+ },
+ "chosen": "selfassess2"
+}

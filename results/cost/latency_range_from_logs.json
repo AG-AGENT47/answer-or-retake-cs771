@@ -1,0 +1,17 @@
+{
+ "smol500": {
+  "min_roll_median": 0.964608907699585,
+  "max_roll_median": 1.0871833562850952,
+  "overall_median": 1.0139594078063965
+ },
+ "smol22": {
+  "min_roll_median": 2.624669909477234,
+  "max_roll_median": 6.327844500541687,
+  "overall_median": 4.0394850969314575
+ },
+ "qwen3b": {
+  "min_roll_median": 3.3326833248138428,
+  "max_roll_median": 6.850708484649658,
+  "overall_median": 4.102112412452698
+ }
+}
