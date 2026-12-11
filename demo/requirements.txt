@@ -1,0 +1,8 @@
+# live demo (GPU machine, e.g. Google Colab); torch is preinstalled on Colab
+torch
+transformers>=4.57
+accelerate
+open_clip_torch
+gradio>=5
+pillow
+numpy

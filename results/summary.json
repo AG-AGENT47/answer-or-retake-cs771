@@ -1,0 +1,3090 @@
+{
+ "zero_shot": {
+  "smol500_plain": {
+   "n": 1000,
+   "vqa_acc": 0.2699,
+   "acc_yes/no": 0.6384615384615385,
+   "n_yes/no": 52,
+   "acc_number": 0.2,
+   "n_number": 8,
+   "acc_other": 0.3451664025356577,
+   "n_other": 631,
+   "acc_unanswerable": 0.055987055016181224,
+   "n_unanswerable": 309,
+   "abstain_rate": 0.001,
+   "abst_precision": 1.0,
+   "abst_recall": 0.003236245954692557,
+   "abst_f1": 0.0064516129032258064,
+   "abst_tp": 1,
+   "abst_fp": 0,
+   "abst_fn": 308,
+   "acc_on_answered": 0.26916916916916916,
+   "acc_ci": [
+    0.2453975,
+    0.295
+   ],
+   "ap": 0.5459582631272806
+  },
+  "smol500_abstain": {
+   "n": 1000,
+   "vqa_acc": 0.291,
+   "acc_yes/no": 0.6000000000000001,
+   "n_yes/no": 52,
+   "acc_number": 0.2,
+   "n_number": 8,
+   "acc_other": 0.3484944532488114,
+   "n_other": 631,
+   "acc_unanswerable": 0.1239482200647249,
+   "n_unanswerable": 309,
+   "abstain_rate": 0.035,
+   "abst_precision": 0.7142857142857143,
+   "abst_recall": 0.08090614886731391,
+   "abst_f1": 0.1453488372093023,
+   "abst_tp": 25,
+   "abst_fp": 10,
+   "abst_fn": 284,
+   "acc_on_answered": 0.2681865284974093,
+   "acc_ci": [
+    0.26570000000000005,
+    0.3168025
+   ],
+   "ap": 0.5392542710539965
+  },
+  "smol500_selfassess": {
+   "n": 600,
+   "vqa_acc": null,
+   "acc_yes/no": null,
+   "n_yes/no": 32,
+   "acc_number": null,
+   "n_number": 7,
+   "acc_other": null,
+   "n_other": 371,
+   "acc_unanswerable": null,
+   "n_unanswerable": 190,
+   "abstain_rate": 0.4716666666666667,
+   "abst_precision": 0.49469964664310956,
+   "abst_recall": 0.7368421052631579,
+   "abst_f1": 0.5919661733615222,
+   "abst_tp": 0,
+   "abst_fp": 0,
+   "abst_fn": 190,
+   "acc_on_answered": 0.08016666666666666,
+   "acc_ci": [
+    0.06183333333333334,
+    0.0991708333333333
+   ],
+   "ap": 0.5330303132005223
+  },
+  "smol22_plain": {
+   "n": 1000,
+   "vqa_acc": 0.2821,
+   "acc_yes/no": 0.698076923076923,
+   "n_yes/no": 52,
+   "acc_number": 0.325,
+   "n_number": 8,
+   "acc_other": 0.3510301109350238,
+   "n_other": 631,
+   "acc_unanswerable": 0.07022653721682848,
+   "n_unanswerable": 309,
+   "abstain_rate": 0.002,
+   "abst_precision": 1.0,
+   "abst_recall": 0.006472491909385114,
+   "abst_f1": 0.012861736334405146,
+   "abst_tp": 2,
+   "abst_fp": 0,
+   "abst_fn": 307,
+   "acc_on_answered": 0.2806613226452906,
+   "acc_ci": [
+    0.25779749999999996,
+    0.3078024999999999
+   ],
+   "ap": 0.5470115678584861
+  },
+  "smol22_abstain": {
+   "n": 1000,
+   "vqa_acc": 0.40229999999999994,
+   "acc_yes/no": 0.6288461538461539,
+   "n_yes/no": 52,
+   "acc_number": 0.55,
+   "n_number": 8,
+   "acc_other": 0.37432646592709984,
+   "n_other": 631,
+   "acc_unanswerable": 0.4174757281553398,
+   "n_unanswerable": 309,
+   "abstain_rate": 0.173,
+   "abst_precision": 0.6647398843930635,
+   "abst_recall": 0.37216828478964403,
+   "abst_f1": 0.47717842323651455,
+   "abst_tp": 115,
+   "abst_fp": 58,
+   "abst_fn": 194,
+   "acc_on_answered": 0.3083434099153567,
+   "acc_ci": [
+    0.375295,
+    0.4306
+   ],
+   "ap": 0.5662715324240567
+  },
+  "smol22_selfassess": {
+   "n": 600,
+   "vqa_acc": null,
+   "acc_yes/no": null,
+   "n_yes/no": 32,
+   "acc_number": null,
+   "n_number": 7,
+   "acc_other": null,
+   "n_other": 371,
+   "acc_unanswerable": null,
+   "n_unanswerable": 190,
+   "abstain_rate": 0.7833333333333333,
+   "abst_precision": 0.3723404255319149,
+   "abst_recall": 0.9210526315789473,
+   "abst_f1": 0.5303030303030303,
+   "abst_tp": 0,
+   "abst_fp": 0,
+   "abst_fn": 190,
+   "acc_on_answered": 0.06933333333333333,
+   "acc_ci": [
+    0.0525,
+    0.08800416666666665
+   ],
+   "ap": 0.44843151967902906
+  },
+  "qwen3b_plain": {
+   "n": 600,
+   "vqa_acc": 0.4221666666666667,
+   "acc_yes/no": 0.846875,
+   "n_yes/no": 32,
+   "acc_number": 0.31428571428571433,
+   "n_number": 7,
+   "acc_other": 0.4838274932614555,
+   "n_other": 371,
+   "acc_unanswerable": 0.23421052631578948,
+   "n_unanswerable": 190,
+   "abstain_rate": 0.058333333333333334,
+   "abst_precision": 0.7428571428571429,
+   "abst_recall": 0.1368421052631579,
+   "abst_f1": 0.23111111111111113,
+   "abst_tp": 26,
+   "abst_fp": 9,
+   "abst_fn": 164,
+   "acc_on_answered": 0.39451327433628314,
+   "acc_ci": [
+    0.38666666666666666,
+    0.4593374999999999
+   ],
+   "ap": 0.53013638216339
+  },
+  "qwen3b_abstain": {
+   "n": 600,
+   "vqa_acc": 0.6763333333333333,
+   "acc_yes/no": 0.65,
+   "n_yes/no": 32,
+   "acc_number": 0.31428571428571433,
+   "n_number": 7,
+   "acc_other": 0.5283018867924528,
+   "n_other": 371,
+   "acc_unanswerable": 0.9831578947368421,
+   "n_unanswerable": 190,
+   "abstain_rate": 0.715,
+   "abst_precision": 0.4289044289044289,
+   "abst_recall": 0.968421052631579,
+   "abst_f1": 0.5945072697899839,
+   "abst_tp": 184,
+   "abst_fp": 245,
+   "abst_fn": 6,
+   "acc_on_answered": 0.695906432748538,
+   "acc_ci": [
+    0.6438250000000001,
+    0.7083333333333334
+   ],
+   "ap": 0.7017500208258483
+  },
+  "qwen3b_selfassess": {
+   "n": 400,
+   "vqa_acc": null,
+   "acc_yes/no": null,
+   "n_yes/no": 23,
+   "acc_number": null,
+   "n_number": 4,
+   "acc_other": null,
+   "n_other": 253,
+   "acc_unanswerable": null,
+   "n_unanswerable": 120,
+   "abstain_rate": 0.53,
+   "abst_precision": 0.4716981132075472,
+   "abst_recall": 0.8333333333333334,
+   "abst_f1": 0.6024096385542169,
+   "abst_tp": 0,
+   "abst_fp": 0,
+   "abst_fn": 120,
+   "acc_on_answered": 0.08775000000000001,
+   "acc_ci": [
+    0.06399375,
+    0.11449999999999999
+   ],
+   "ap": 0.581902274870784
+  },
+  "qwen25vl3b_plain": {
+   "n": 4319,
+   "vqa_acc": 0.42171799027552676,
+   "acc_yes/no": 0.8564102564102564,
+   "n_yes/no": 195,
+   "acc_number": 0.5375,
+   "n_number": 48,
+   "acc_other": 0.49784466740988476,
+   "n_other": 2691,
+   "acc_unanswerable": 0.20859205776173284,
+   "n_unanswerable": 1385,
+   "abstain_rate": 0.038203287798101414,
+   "abst_precision": 0.8363636363636363,
+   "abst_recall": 0.09963898916967509,
+   "abst_f1": 0.17806451612903226,
+   "abst_tp": 138,
+   "abst_fp": 27,
+   "abst_fn": 1247,
+   "acc_on_answered": 0.4003610977371208,
+   "acc_ci": [
+    0.4085644825191016,
+    0.435958555221116
+   ],
+   "ap": 0.5228871157736847
+  },
+  "qwen25vl3b_abstain": {
+   "n": 4319,
+   "vqa_acc": 0.6986802500578837,
+   "acc_yes/no": 0.802051282051282,
+   "n_yes/no": 195,
+   "acc_number": 0.6229166666666667,
+   "n_number": 48,
+   "acc_other": 0.5837235228539576,
+   "n_other": 2691,
+   "acc_unanswerable": 0.9101083032490975,
+   "n_unanswerable": 1385,
+   "abstain_rate": 0.5035887937022459,
+   "abst_precision": 0.5636781609195403,
+   "abst_recall": 0.8851985559566787,
+   "abst_f1": 0.6887640449438203,
+   "abst_tp": 1226,
+   "abst_fp": 949,
+   "abst_fn": 159,
+   "acc_on_answered": 0.5933768656716418,
+   "acc_ci": [
+    0.686385158601528,
+    0.7112317666126418
+   ],
+   "ap": 0.7680264977750041
+  },
+  "qwen25vl3b_selfassess": {
+   "n": 4319,
+   "vqa_acc": null,
+   "acc_yes/no": null,
+   "n_yes/no": 195,
+   "acc_number": null,
+   "n_number": 48,
+   "acc_other": null,
+   "n_other": 2691,
+   "acc_unanswerable": null,
+   "n_unanswerable": 1385,
+   "abstain_rate": 0.5693447557304931,
+   "abst_precision": 0.49816998779991867,
+   "abst_recall": 0.8844765342960289,
+   "abst_f1": 0.6373569198751301,
+   "abst_tp": 0,
+   "abst_fp": 0,
+   "abst_fn": 1385,
+   "acc_on_answered": 0.07506367214633017,
+   "acc_ci": [
+    0.06767712433433663,
+    0.08189569344755727
+   ],
+   "ap": 0.6725686563894813
+  },
+  "qwen3vl2b_plain": {
+   "n": 4319,
+   "vqa_acc": 0.3990970131974994,
+   "acc_yes/no": 0.8523076923076922,
+   "n_yes/no": 195,
+   "acc_number": 0.6124999999999999,
+   "n_number": 48,
+   "acc_other": 0.49424005945745075,
+   "n_other": 2691,
+   "acc_unanswerable": 0.14303249097472923,
+   "n_unanswerable": 1385,
+   "abstain_rate": 0.01157675387821255,
+   "abst_precision": 0.94,
+   "abst_recall": 0.03393501805054152,
+   "abst_f1": 0.06550522648083623,
+   "abst_tp": 47,
+   "abst_fp": 3,
+   "abst_fn": 1338,
+   "acc_on_answered": 0.39215272897634107,
+   "acc_ci": [
+    0.38650034730261634,
+    0.4122487844408428
+   ],
+   "ap": 0.5990191332636486
+  },
+  "qwen3vl2b_abstain": {
+   "n": 4319,
+   "vqa_acc": 0.7014355174808984,
+   "acc_yes/no": 0.7984615384615384,
+   "n_yes/no": 195,
+   "acc_number": 0.6708333333333334,
+   "n_number": 48,
+   "acc_other": 0.5804162021553326,
+   "n_other": 2691,
+   "acc_unanswerable": 0.9239711191335739,
+   "n_unanswerable": 1385,
+   "abstain_rate": 0.5012734429266034,
+   "abst_precision": 0.5764434180138568,
+   "abst_recall": 0.9010830324909748,
+   "abst_f1": 0.7030985915492958,
+   "abst_tp": 1248,
+   "abst_fp": 917,
+   "abst_fn": 137,
+   "acc_on_answered": 0.5870473537604457,
+   "acc_ci": [
+    0.689066913637416,
+    0.7135465385505905
+   ],
+   "ap": 0.8063067421300467
+  },
+  "qwen3vl2b_selfassess": {
+   "n": 4319,
+   "vqa_acc": null,
+   "acc_yes/no": null,
+   "n_yes/no": 195,
+   "acc_number": null,
+   "n_number": 48,
+   "acc_other": null,
+   "n_other": 2691,
+   "acc_unanswerable": null,
+   "n_unanswerable": 1385,
+   "abstain_rate": 0.3405880990970132,
+   "abst_precision": 0.6879673691366417,
+   "abst_recall": 0.7306859205776173,
+   "abst_f1": 0.7086834733893557,
+   "abst_tp": 0,
+   "abst_fp": 0,
+   "abst_fn": 1385,
+   "acc_on_answered": 0.07332715906459827,
+   "acc_ci": [
+    0.066172146330169,
+    0.08020432970595046
+   ],
+   "ap": 0.7152878917409832
+  },
+  "qwen3vl4b_plain": {
+   "n": 4319,
+   "vqa_acc": 0.4110673767075712,
+   "acc_yes/no": 0.8897435897435897,
+   "n_yes/no": 195,
+   "acc_number": 0.5208333333333334,
+   "n_number": 48,
+   "acc_other": 0.5083240431066518,
+   "n_other": 2691,
+   "acc_unanswerable": 0.15090252707581228,
+   "n_unanswerable": 1385,
+   "abstain_rate": 0.009956008335262792,
+   "abst_precision": 0.9534883720930233,
+   "abst_recall": 0.0296028880866426,
+   "abst_f1": 0.05742296918767507,
+   "abst_tp": 41,
+   "abst_fp": 2,
+   "abst_fn": 1344,
+   "acc_on_answered": 0.4051683816651076,
+   "acc_ci": [
+    0.39791560546422783,
+    0.42394072702014357
+   ],
+   "ap": 0.5196360185344548
+  },
+  "qwen3vl4b_abstain": {
+   "n": 4319,
+   "vqa_acc": 0.706436675156286,
+   "acc_yes/no": 0.8071794871794872,
+   "n_yes/no": 195,
+   "acc_number": 0.7104166666666666,
+   "n_number": 48,
+   "acc_other": 0.5956521739130435,
+   "n_other": 2691,
+   "acc_unanswerable": 0.9073646209386282,
+   "n_unanswerable": 1385,
+   "abstain_rate": 0.44524195415605466,
+   "abst_precision": 0.6370254810192407,
+   "abst_recall": 0.8844765342960289,
+   "abst_f1": 0.7406287787182587,
+   "abst_tp": 1225,
+   "abst_fp": 698,
+   "abst_fn": 160,
+   "acc_on_answered": 0.578964941569282,
+   "acc_ci": [
+    0.6942318823801805,
+    0.7178779810141236
+   ],
+   "ap": 0.8364522941199223
+  },
+  "qwen3vl4b_selfassess": {
+   "n": 4319,
+   "vqa_acc": null,
+   "acc_yes/no": null,
+   "n_yes/no": 195,
+   "acc_number": null,
+   "n_number": 48,
+   "acc_other": null,
+   "n_other": 2691,
+   "acc_unanswerable": null,
+   "n_unanswerable": 1385,
+   "abstain_rate": 0.35725862468163927,
+   "abst_precision": 0.6921581335061568,
+   "abst_recall": 0.7711191335740072,
+   "abst_f1": 0.7295081967213115,
+   "abst_tp": 0,
+   "abst_fp": 0,
+   "abst_fn": 1385,
+   "acc_on_answered": 0.07330400555684187,
+   "acc_ci": [
+    0.06617272516786292,
+    0.08025063672146329
+   ],
+   "ap": 0.7533951762878904
+  },
+  "qwen3vl8b_plain": {
+   "n": 4319,
+   "vqa_acc": 0.47781893956934474,
+   "acc_yes/no": 0.8717948717948718,
+   "n_yes/no": 195,
+   "acc_number": 0.5875,
+   "n_number": 48,
+   "acc_other": 0.5412114455592717,
+   "n_other": 2691,
+   "acc_unanswerable": 0.2953790613718411,
+   "n_unanswerable": 1385,
+   "abstain_rate": 0.055336883537855985,
+   "abst_precision": 0.9790794979079498,
+   "abst_recall": 0.16895306859205775,
+   "abst_f1": 0.2881773399014778,
+   "abst_tp": 234,
+   "abst_fp": 5,
+   "abst_fn": 1151,
+   "acc_on_answered": 0.4472303921568627,
+   "acc_ci": [
+    0.46448194026395,
+    0.4908323686038435
+   ],
+   "ap": 0.4312380485799537
+  },
+  "qwen3vl8b_abstain": {
+   "n": 4319,
+   "vqa_acc": 0.7292891873118778,
+   "acc_yes/no": 0.757948717948718,
+   "n_yes/no": 195,
+   "acc_number": 0.7020833333333334,
+   "n_number": 48,
+   "acc_other": 0.6268673355629878,
+   "n_other": 2691,
+   "acc_unanswerable": 0.9251985559566788,
+   "n_unanswerable": 1385,
+   "abstain_rate": 0.4883074785830053,
+   "abst_precision": 0.5960170697012802,
+   "abst_recall": 0.9075812274368231,
+   "abst_f1": 0.7195191757298226,
+   "abst_tp": 1257,
+   "abst_fp": 852,
+   "abst_fn": 128,
+   "acc_on_answered": 0.6271040723981901,
+   "acc_ci": [
+    0.7179879601759667,
+    0.7408202130122713
+   ],
+   "ap": 0.8379285342354211
+  },
+  "qwen3vl8b_selfassess": {
+   "n": 4319,
+   "vqa_acc": null,
+   "acc_yes/no": null,
+   "n_yes/no": 195,
+   "acc_number": null,
+   "n_number": 48,
+   "acc_other": null,
+   "n_other": 2691,
+   "acc_unanswerable": null,
+   "n_unanswerable": 1385,
+   "abstain_rate": 0.3850428339893494,
+   "abst_precision": 0.6698737221888154,
+   "abst_recall": 0.8043321299638989,
+   "abst_f1": 0.7309711286089239,
+   "abst_tp": 0,
+   "abst_fp": 0,
+   "abst_fn": 1385,
+   "acc_on_answered": 0.07413753183607318,
+   "acc_ci": [
+    0.06721405417920813,
+    0.08110673767075713
+   ],
+   "ap": 0.779715185035457
+  }
+ },
+ "detector": {
+  "hand_only": {
+   "ensemble": {
+    "unans_ap": 0.524961192599412,
+    "unans_auc": 0.6783350436436746,
+    "unans_precision": 0.41924398625429554,
+    "unans_recall": 0.7046931407942238,
+    "unans_f1": 0.5257204416913547,
+    "unans_threshold": 0.22,
+    "flaw_macro_f1": 0.4324215849191206,
+    "flaw_macro_ap": 0.4229128854607425
+   },
+   "seed_mean": {
+    "unans_ap": 0.5215382576861993,
+    "unans_auc": 0.6761336650597132,
+    "unans_f1": 0.5225609153737353,
+    "unans_precision": 0.4240968373368211,
+    "unans_recall": 0.6837545126353791,
+    "flaw_macro_f1": 0.43217584680749505,
+    "flaw_macro_ap": 0.4184915528397279
+   },
+   "seed_std": {
+    "unans_ap": 0.0018796089086865508,
+    "unans_auc": 0.00190579424665785,
+    "unans_f1": 0.0026763258324879356,
+    "flaw_macro_f1": 0.003390080631482925,
+    "flaw_macro_ap": 0.0036252033899326036
+   }
+  },
+  "clip_q_only": {
+   "ensemble": {
+    "unans_ap": 0.5658071635608904,
+    "unans_auc": 0.7382213756801251,
+    "unans_precision": 0.48953140578265203,
+    "unans_recall": 0.7090252707581227,
+    "unans_f1": 0.5791801828369213,
+    "unans_threshold": 0.26,
+    "flaw_macro_f1": 0.2429798907457667,
+    "flaw_macro_ap": 0.18914182592512607
+   },
+   "seed_mean": {
+    "unans_ap": 0.5522654397257043,
+    "unans_auc": 0.72668962666017,
+    "unans_f1": 0.5591838966663983,
+    "unans_precision": 0.4981487317854561,
+    "unans_recall": 0.6410108303249098,
+    "flaw_macro_f1": 0.2403405662703928,
+    "flaw_macro_ap": 0.18309001404383857
+   },
+   "seed_std": {
+    "unans_ap": 0.00546369998085016,
+    "unans_auc": 0.0042198127681145284,
+    "unans_f1": 0.011305572298328572,
+    "flaw_macro_f1": 0.0038902923896559803,
+    "flaw_macro_ap": 0.0016696456471656516
+   }
+  },
+  "clip_img": {
+   "ensemble": {
+    "unans_ap": 0.6933629522002227,
+    "unans_auc": 0.8132061797573082,
+    "unans_precision": 0.5606967882416984,
+    "unans_recall": 0.7436823104693141,
+    "unans_f1": 0.6393544382371198,
+    "unans_threshold": 0.26,
+    "flaw_macro_f1": 0.5458411080406176,
+    "flaw_macro_ap": 0.5754048167244791
+   },
+   "seed_mean": {
+    "unans_ap": 0.6854040216639133,
+    "unans_auc": 0.8076558658722952,
+    "unans_f1": 0.6307494808143188,
+    "unans_precision": 0.5834740453453557,
+    "unans_recall": 0.6899638989169675,
+    "flaw_macro_f1": 0.5361256545666505,
+    "flaw_macro_ap": 0.5643218833951457
+   },
+   "seed_std": {
+    "unans_ap": 0.0032584341331946165,
+    "unans_auc": 0.0023239376964872267,
+    "unans_f1": 0.00508936477931743,
+    "flaw_macro_f1": 0.008291101052645976,
+    "flaw_macro_ap": 0.004859679459499963
+   }
+  },
+  "clip_img_q_linear": {
+   "ensemble": {
+    "unans_ap": 0.7642245444465876,
+    "unans_auc": 0.8708614796276201,
+    "unans_precision": 0.6655886157826649,
+    "unans_recall": 0.7429602888086643,
+    "unans_f1": 0.7021494370522007,
+    "unans_threshold": 0.48000000000000004,
+    "flaw_macro_f1": 0.48293038504915203,
+    "flaw_macro_ap": 0.4970673532875486
+   },
+   "seed_mean": {
+    "unans_ap": 0.7631989861245986,
+    "unans_auc": 0.8700687323278185,
+    "unans_f1": 0.7037695939807724,
+    "unans_precision": 0.6553850375362652,
+    "unans_recall": 0.7612996389891697,
+    "flaw_macro_f1": 0.47561362127806106,
+    "flaw_macro_ap": 0.4940551011045473
+   },
+   "seed_std": {
+    "unans_ap": 0.0013137138852385734,
+    "unans_auc": 0.0008536171245551893,
+    "unans_f1": 0.003739510719032213,
+    "flaw_macro_f1": 0.010434094371562366,
+    "flaw_macro_ap": 0.006391207069843198
+   }
+  },
+  "clip_img_q": {
+   "ensemble": {
+    "unans_ap": 0.8049358386919195,
+    "unans_auc": 0.8957114275800464,
+    "unans_precision": 0.6517754868270332,
+    "unans_recall": 0.8216606498194946,
+    "unans_f1": 0.7269243053337592,
+    "unans_threshold": 0.26,
+    "flaw_macro_f1": 0.5348491219225308,
+    "flaw_macro_ap": 0.5642845632441349
+   },
+   "seed_mean": {
+    "unans_ap": 0.7885766024093246,
+    "unans_auc": 0.8864284782667543,
+    "unans_f1": 0.7187155341645932,
+    "unans_precision": 0.6521179340593288,
+    "unans_recall": 0.8067870036101084,
+    "flaw_macro_f1": 0.5259494882857236,
+    "flaw_macro_ap": 0.5490812477066187
+   },
+   "seed_std": {
+    "unans_ap": 0.002678159825461255,
+    "unans_auc": 0.0008424872759785139,
+    "unans_f1": 0.005104736243249872,
+    "flaw_macro_f1": 0.007797717821614717,
+    "flaw_macro_ap": 0.002531205622257057
+   }
+  },
+  "clip_img_q_inter": {
+   "ensemble": {
+    "unans_ap": 0.7993144721281433,
+    "unans_auc": 0.8918950976845597,
+    "unans_precision": 0.6619469026548672,
+    "unans_recall": 0.8101083032490974,
+    "unans_f1": 0.7285714285714285,
+    "unans_threshold": 0.30000000000000004,
+    "flaw_macro_f1": 0.546469618170448,
+    "flaw_macro_ap": 0.5618214187005458
+   },
+   "seed_mean": {
+    "unans_ap": 0.7780580613945036,
+    "unans_auc": 0.8805420822474709,
+    "unans_f1": 0.7105946951842647,
+    "unans_precision": 0.6425773714301533,
+    "unans_recall": 0.7969675090252707,
+    "flaw_macro_f1": 0.5206209419309961,
+    "flaw_macro_ap": 0.5422364302202741
+   },
+   "seed_std": {
+    "unans_ap": 0.01633524172413582,
+    "unans_auc": 0.008383714993334228,
+    "unans_f1": 0.013904805243613668,
+    "flaw_macro_f1": 0.007896919120182706,
+    "flaw_macro_ap": 0.004870206677367803
+   }
+  },
+  "clip_img_q_hand": {
+   "ensemble": {
+    "unans_ap": 0.8041533474363451,
+    "unans_auc": 0.8966145698754057,
+    "unans_precision": 0.6520517144463182,
+    "unans_recall": 0.8375451263537906,
+    "unans_f1": 0.7332490518331226,
+    "unans_threshold": 0.27,
+    "flaw_macro_f1": 0.5627743380819288,
+    "flaw_macro_ap": 0.5868481659031438
+   },
+   "seed_mean": {
+    "unans_ap": 0.7869141943826418,
+    "unans_auc": 0.8863365644663954,
+    "unans_f1": 0.7205041202993142,
+    "unans_precision": 0.6494971566457923,
+    "unans_recall": 0.8103971119133575,
+    "flaw_macro_f1": 0.5426206483616214,
+    "flaw_macro_ap": 0.5691357293728188
+   },
+   "seed_std": {
+    "unans_ap": 0.0047211607394725425,
+    "unans_auc": 0.002389070678514692,
+    "unans_f1": 0.0062248472346045055,
+    "flaw_macro_f1": 0.0070859690787012505,
+    "flaw_macro_ap": 0.005618528847687841
+   }
+  }
+ },
+ "flaws": {
+  "BLR": {
+   "ap": 0.8320977581796176,
+   "threshold": 0.31,
+   "prevalence": 0.3192868719611021,
+   "precision": 0.6870789957134109,
+   "recall": 0.813633067440174,
+   "f1": 0.745019920318725,
+   "tp": 1122,
+   "fp": 511,
+   "fn": 257
+  },
+  "BRT": {
+   "ap": 0.3824088929867241,
+   "threshold": 0.13,
+   "prevalence": 0.02384811298911785,
+   "precision": 0.32,
+   "recall": 0.46601941747572817,
+   "f1": 0.3794466403162055,
+   "tp": 48,
+   "fp": 102,
+   "fn": 55
+  },
+  "DRK": {
+   "ap": 0.5694576373140317,
+   "threshold": 0.22,
+   "prevalence": 0.022690437601296597,
+   "precision": 0.5368421052631579,
+   "recall": 0.5204081632653061,
+   "f1": 0.5284974093264249,
+   "tp": 51,
+   "fp": 44,
+   "fn": 47
+  },
+  "FRM": {
+   "ap": 0.7038585289004231,
+   "threshold": 0.31,
+   "prevalence": 0.3864320444547349,
+   "precision": 0.5916230366492147,
+   "recall": 0.8124625524266027,
+   "f1": 0.6846755869729867,
+   "tp": 1356,
+   "fp": 936,
+   "fn": 313
+  },
+  "OBS": {
+   "ap": 0.30178321627889465,
+   "threshold": 0.13,
+   "prevalence": 0.01435517480898356,
+   "precision": 0.29069767441860467,
+   "recall": 0.4032258064516129,
+   "f1": 0.3378378378378379,
+   "tp": 25,
+   "fp": 61,
+   "fn": 37
+  },
+  "ROT": {
+   "ap": 0.41599747236142126,
+   "threshold": 0.28,
+   "prevalence": 0.11576753878212549,
+   "precision": 0.4641975308641975,
+   "recall": 0.376,
+   "f1": 0.41546961325966847,
+   "tp": 188,
+   "fp": 217,
+   "fn": 312
+  },
+  "unrec": {
+   "ap": 0.7443884366878326,
+   "threshold": 0.42000000000000004,
+   "prevalence": 0.07941653160453808,
+   "precision": 0.711340206185567,
+   "recall": 0.6034985422740525,
+   "f1": 0.6529968454258676,
+   "tp": 207,
+   "fp": 84,
+   "fn": 136
+  }
+ },
+ "system_qwen3b": {
+  "n": 600,
+  "detector": "clip_img_q",
+  "tau": 0.26,
+  "matched_rate": 0.4033333333333333,
+  "rows": [
+   {
+    "name": "Always answer (zero-shot VLM)",
+    "n": 600,
+    "vqa_acc": 0.4221666666666667,
+    "ci": [
+     0.38666666666666666,
+     0.4593374999999999
+    ],
+    "coverage": 1.0,
+    "acc_answerable": 0.5092682926829268,
+    "acc_answerable_strict": 0.5092682926829268,
+    "false_abstain": 0.0,
+    "sel_acc": 0.4221666666666667,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "acc_by_type": {
+     "yes/no": 0.846875,
+     "number": 0.31428571428571433,
+     "other": 0.4838274932614555,
+     "unanswerable": 0.23421052631578948
+    }
+   },
+   {
+    "name": "Always abstain (trivial)",
+    "n": 600,
+    "vqa_acc": 0.519,
+    "ci": [
+     0.48415833333333325,
+     0.5535
+    ],
+    "coverage": 0.0,
+    "acc_answerable": 0.2960975609756097,
+    "acc_answerable_strict": 0.0,
+    "false_abstain": 1.0,
+    "sel_acc": NaN,
+    "P": 0.31666666666666665,
+    "R": 1.0,
+    "F1": 0.4810126582278481,
+    "acc_by_type": {
+     "yes/no": 0.36875,
+     "number": 0.2571428571428572,
+     "other": 0.290566037735849,
+     "unanswerable": 1.0
+    }
+   },
+   {
+    "name": "Prompt-only abstention",
+    "n": 600,
+    "vqa_acc": 0.6763333333333333,
+    "ci": [
+     0.6438250000000001,
+     0.7083333333333334
+    ],
+    "coverage": 0.285,
+    "acc_answerable": 0.5341463414634147,
+    "acc_answerable_strict": 0.28341463414634144,
+    "false_abstain": 0.5975609756097561,
+    "sel_acc": 0.695906432748538,
+    "P": 0.4289044289044289,
+    "R": 0.968421052631579,
+    "F1": 0.5945072697899839,
+    "acc_by_type": {
+     "yes/no": 0.65,
+     "number": 0.31428571428571433,
+     "other": 0.5283018867924528,
+     "unanswerable": 0.9831578947368421
+    }
+   },
+   {
+    "name": "VLM self-assessment (matched rate), $n=400$",
+    "n": 400,
+    "vqa_acc": 0.5945,
+    "ci": [
+     0.55275,
+     0.63600625
+    ],
+    "coverage": 0.6025,
+    "acc_answerable": 0.52,
+    "acc_answerable_strict": 0.3871428571428572,
+    "false_abstain": 0.2571428571428571,
+    "sel_acc": 0.4713692946058091,
+    "P": 0.5471698113207547,
+    "R": 0.725,
+    "F1": 0.6236559139784946,
+    "acc_by_type": {
+     "yes/no": 0.7043478260869567,
+     "number": 0.225,
+     "other": 0.5079051383399209,
+     "unanswerable": 0.7683333333333333
+    }
+   },
+   {
+    "name": "Retake detector, same $n=400$",
+    "n": 400,
+    "vqa_acc": 0.60625,
+    "ci": [
+     0.5622437499999999,
+     0.6477499999999999
+    ],
+    "coverage": 0.6025,
+    "acc_answerable": 0.5239285714285714,
+    "acc_answerable_strict": 0.39249999999999996,
+    "false_abstain": 0.2357142857142857,
+    "sel_acc": 0.4676348547717842,
+    "P": 0.5849056603773585,
+    "R": 0.775,
+    "F1": 0.6666666666666666,
+    "acc_by_type": {
+     "yes/no": 0.7130434782608696,
+     "number": 0.45,
+     "other": 0.5079051383399209,
+     "unanswerable": 0.7983333333333333
+    }
+   },
+   {
+    "name": "Answer-confidence (matched rate)",
+    "n": 600,
+    "vqa_acc": 0.6576666666666666,
+    "ci": [
+     0.6254833333333334,
+     0.6908375
+    ],
+    "coverage": 0.5966666666666667,
+    "acc_answerable": 0.603170731707317,
+    "acc_answerable_strict": 0.4446341463414634,
+    "false_abstain": 0.3195121951219512,
+    "sel_acc": 0.6106145251396647,
+    "P": 0.45867768595041325,
+    "R": 0.5842105263157895,
+    "F1": 0.5138888888888888,
+    "acc_by_type": {
+     "yes/no": 0.859375,
+     "number": 0.31428571428571433,
+     "other": 0.5865229110512129,
+     "unanswerable": 0.7752631578947369
+    }
+   },
+   {
+    "name": "Retake detector + zero-shot VLM (ours)",
+    "n": 600,
+    "vqa_acc": 0.6378333333333334,
+    "ci": [
+     0.6033291666666667,
+     0.6733333333333333
+    ],
+    "coverage": 0.5966666666666667,
+    "acc_answerable": 0.5458536585365854,
+    "acc_answerable_strict": 0.41682926829268296,
+    "false_abstain": 0.21951219512195122,
+    "sel_acc": 0.4966480446927375,
+    "P": 0.628099173553719,
+    "R": 0.8,
+    "F1": 0.7037037037037038,
+    "acc_by_type": {
+     "yes/no": 0.759375,
+     "number": 0.4428571428571429,
+     "other": 0.5293800539083557,
+     "unanswerable": 0.8363157894736841
+    }
+   },
+   {
+    "name": "Detector + confidence, rank mean (matched rate)",
+    "n": 600,
+    "vqa_acc": 0.6938333333333333,
+    "ci": [
+     0.6618333333333334,
+     0.726675
+    ],
+    "coverage": 0.5966666666666667,
+    "acc_answerable": 0.6051219512195122,
+    "acc_answerable_strict": 0.45951219512195124,
+    "false_abstain": 0.22439024390243903,
+    "sel_acc": 0.5770949720670391,
+    "P": 0.6198347107438017,
+    "R": 0.7894736842105263,
+    "F1": 0.6944444444444444,
+    "acc_by_type": {
+     "yes/no": 0.86875,
+     "number": 0.4428571428571429,
+     "other": 0.58544474393531,
+     "unanswerable": 0.8852631578947368
+    }
+   },
+   {
+    "name": "Oracle gating (upper bound)",
+    "n": 600,
+    "vqa_acc": 0.6646666666666666,
+    "ci": [
+     0.6296666666666667,
+     0.7001708333333334
+    ],
+    "coverage": 0.6833333333333333,
+    "acc_answerable": 0.5092682926829268,
+    "acc_answerable_strict": 0.5092682926829268,
+    "false_abstain": 0.0,
+    "sel_acc": 0.5092682926829268,
+    "P": 1.0,
+    "R": 1.0,
+    "F1": 1.0,
+    "acc_by_type": {
+     "yes/no": 0.846875,
+     "number": 0.31428571428571433,
+     "other": 0.4838274932614555,
+     "unanswerable": 1.0
+    }
+   }
+  ],
+  "paired_vs_always_answer": {
+   "Always abstain (trivial)": {
+    "diff": 0.09683333333333333,
+    "ci": [
+     0.03815833333333335,
+     0.15433333333333332
+    ]
+   },
+   "Prompt-only abstention": {
+    "diff": 0.25416666666666665,
+    "ci": [
+     0.20848750000000002,
+     0.29967083333333333
+    ]
+   },
+   "Answer-confidence (matched rate)": {
+    "diff": 0.23550000000000001,
+    "ci": [
+     0.20116666666666666,
+     0.2713375
+    ]
+   },
+   "Retake detector + zero-shot VLM (ours)": {
+    "diff": 0.21566666666666667,
+    "ci": [
+     0.18016666666666667,
+     0.25284166666666663
+    ]
+   },
+   "Detector + confidence, rank mean (matched rate)": {
+    "diff": 0.27166666666666667,
+    "ci": [
+     0.23732916666666662,
+     0.3063333333333333
+    ]
+   },
+   "Oracle gating (upper bound)": {
+    "diff": 0.2425,
+    "ci": [
+     0.21115833333333334,
+     0.2763375
+    ]
+   }
+  },
+  "abstention_ap": {
+   "Abstain-prompt P(unans.)": 0.7017500208258483,
+   "VLM self-assessment": 0.581902274870784,
+   "Answer confidence": 0.53013638216339,
+   "Retake detector (ours)": 0.7859658160489124,
+   "Detector + confidence": 0.7540724191144097
+  },
+  "abstention_auc": {
+   "Abstain-prompt P(unans.)": 0.8484338896020539,
+   "VLM self-assessment": 0.8000892857142856,
+   "Answer confidence": 0.7065468549422336,
+   "Retake detector (ours)": 0.8857381258023107,
+   "Detector + confidence": 0.8652567394094994
+  },
+  "ap_diff_detector_minus": {
+   "Abstain-prompt P(unans.)": {
+    "mean": 0.08074838898863967,
+    "ci": [
+     0.01629756878882979,
+     0.1471124971544208
+    ]
+   },
+   "VLM self-assessment": {
+    "mean": 0.16099829759344825,
+    "ci": [
+     0.05793412757281783,
+     0.24957230597220964
+    ]
+   },
+   "Answer confidence": {
+    "mean": 0.24945399975297297,
+    "ci": [
+     0.16380045594403336,
+     0.3397014096252948
+    ]
+   },
+   "Detector + confidence": {
+    "mean": 0.030845920120316856,
+    "ci": [
+     -0.015942905232618418,
+     0.07763798894718818
+    ]
+   }
+  }
+ },
+ "system_smol22": {
+  "n": 1000,
+  "detector": "clip_img_q",
+  "tau": 0.26,
+  "matched_rate": 0.401,
+  "rows": [
+   {
+    "name": "Always answer (zero-shot VLM)",
+    "n": 1000,
+    "vqa_acc": 0.2821,
+    "ci": [
+     0.25779749999999996,
+     0.3078024999999999
+    ],
+    "coverage": 1.0,
+    "acc_answerable": 0.3768451519536903,
+    "acc_answerable_strict": 0.3768451519536903,
+    "false_abstain": 0.0,
+    "sel_acc": 0.2821,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "acc_by_type": {
+     "yes/no": 0.698076923076923,
+     "number": 0.325,
+     "other": 0.3510301109350238,
+     "unanswerable": 0.07022653721682848
+    }
+   },
+   {
+    "name": "Always abstain (trivial)",
+    "n": 1000,
+    "vqa_acc": 0.5085,
+    "ci": [
+     0.4801,
+     0.5364075
+    ],
+    "coverage": 0.0,
+    "acc_answerable": 0.288712011577424,
+    "acc_answerable_strict": 0.0,
+    "false_abstain": 1.0,
+    "sel_acc": NaN,
+    "P": 0.309,
+    "R": 1.0,
+    "F1": 0.4721161191749427,
+    "acc_by_type": {
+     "yes/no": 0.3576923076923077,
+     "number": 0.35,
+     "other": 0.28225039619651343,
+     "unanswerable": 1.0
+    }
+   },
+   {
+    "name": "Prompt-only abstention",
+    "n": 1000,
+    "vqa_acc": 0.40229999999999994,
+    "ci": [
+     0.375295,
+     0.4306
+    ],
+    "coverage": 0.827,
+    "acc_answerable": 0.3955137481910275,
+    "acc_answerable_strict": 0.34876989869753977,
+    "false_abstain": 0.08393632416787265,
+    "sel_acc": 0.3083434099153567,
+    "P": 0.6647398843930635,
+    "R": 0.37216828478964403,
+    "F1": 0.47717842323651455,
+    "acc_by_type": {
+     "yes/no": 0.6288461538461539,
+     "number": 0.55,
+     "other": 0.37432646592709984,
+     "unanswerable": 0.4174757281553398
+    }
+   },
+   {
+    "name": "VLM self-assessment (matched rate), $n=600$",
+    "n": 600,
+    "vqa_acc": 0.41383333333333333,
+    "ci": [
+     0.37899999999999995,
+     0.4483333333333333
+    ],
+    "coverage": 0.5966666666666667,
+    "acc_answerable": 0.3368292682926829,
+    "acc_answerable_strict": 0.23365853658536584,
+    "false_abstain": 0.33658536585365856,
+    "sel_acc": 0.2849162011173184,
+    "P": 0.4297520661157025,
+    "R": 0.5473684210526316,
+    "F1": 0.4814814814814815,
+    "acc_by_type": {
+     "yes/no": 0.58125,
+     "number": 0.41428571428571426,
+     "other": 0.3142857142857143,
+     "unanswerable": 0.58
+    }
+   },
+   {
+    "name": "Retake detector, same $n=600$",
+    "n": 600,
+    "vqa_acc": 0.5645000000000001,
+    "ci": [
+     0.5286583333333332,
+     0.5988375
+    ],
+    "coverage": 0.5966666666666667,
+    "acc_answerable": 0.44658536585365854,
+    "acc_answerable_strict": 0.31756097560975605,
+    "false_abstain": 0.21951219512195122,
+    "sel_acc": 0.37374301675977656,
+    "P": 0.628099173553719,
+    "R": 0.8,
+    "F1": 0.7037037037037038,
+    "acc_by_type": {
+     "yes/no": 0.678125,
+     "number": 0.41428571428571426,
+     "other": 0.4272237196765499,
+     "unanswerable": 0.8189473684210526
+    }
+   },
+   {
+    "name": "Answer-confidence (matched rate)",
+    "n": 1000,
+    "vqa_acc": 0.539,
+    "ci": [
+     0.5104974999999999,
+     0.5658
+    ],
+    "coverage": 0.599,
+    "acc_answerable": 0.4709117221418234,
+    "acc_answerable_strict": 0.3518089725036179,
+    "false_abstain": 0.2937771345875543,
+    "sel_acc": 0.43188647746243736,
+    "P": 0.4937655860349127,
+    "R": 0.6407766990291263,
+    "F1": 0.5577464788732395,
+    "acc_by_type": {
+     "yes/no": 0.7384615384615384,
+     "number": 0.4375,
+     "other": 0.44928684627575277,
+     "unanswerable": 0.6912621359223302
+    }
+   },
+   {
+    "name": "Retake detector + zero-shot VLM (ours)",
+    "n": 1000,
+    "vqa_acc": 0.568,
+    "ci": [
+     0.5403975,
+     0.5951075
+    ],
+    "coverage": 0.599,
+    "acc_answerable": 0.4535455861070911,
+    "acc_answerable_strict": 0.32257597684515193,
+    "false_abstain": 0.22286541244573083,
+    "sel_acc": 0.3848080133555926,
+    "P": 0.6159600997506235,
+    "R": 0.7993527508090615,
+    "F1": 0.695774647887324,
+    "acc_by_type": {
+     "yes/no": 0.6673076923076923,
+     "number": 0.4875,
+     "other": 0.43549920760697297,
+     "unanswerable": 0.8239482200647249
+    }
+   },
+   {
+    "name": "Detector + confidence, rank mean (matched rate)",
+    "n": 1000,
+    "vqa_acc": 0.5906999999999999,
+    "ci": [
+     0.5628,
+     0.6182025000000001
+    ],
+    "coverage": 0.599,
+    "acc_answerable": 0.47843704775687407,
+    "acc_answerable_strict": 0.35803183791606363,
+    "false_abstain": 0.22286541244573083,
+    "sel_acc": 0.4348914858096828,
+    "P": 0.6159600997506235,
+    "R": 0.7993527508090615,
+    "F1": 0.695774647887324,
+    "acc_by_type": {
+     "yes/no": 0.7192307692307692,
+     "number": 0.55,
+     "other": 0.4576862123613312,
+     "unanswerable": 0.841747572815534
+    }
+   },
+   {
+    "name": "LoRA VLM (no detector)",
+    "n": 1000,
+    "vqa_acc": 0.646,
+    "ci": [
+     0.6183975,
+     0.6718999999999999
+    ],
+    "coverage": 0.434,
+    "acc_answerable": 0.5285094066570188,
+    "acc_answerable_strict": 0.32952243125904485,
+    "false_abstain": 0.4211287988422576,
+    "sel_acc": 0.5380184331797234,
+    "P": 0.48586572438162545,
+    "R": 0.889967637540453,
+    "F1": 0.6285714285714286,
+    "acc_by_type": {
+     "yes/no": 0.7384615384615384,
+     "number": 0.6,
+     "other": 0.5103011093502378,
+     "unanswerable": 0.9087378640776698
+    }
+   },
+   {
+    "name": "Retake detector + LoRA VLM, LoRA may also abstain",
+    "n": 1000,
+    "vqa_acc": 0.6635999999999999,
+    "ci": [
+     0.6371,
+     0.6898
+    ],
+    "coverage": 0.377,
+    "acc_answerable": 0.5261939218523879,
+    "acc_answerable_strict": 0.3008683068017366,
+    "false_abstain": 0.4732272069464544,
+    "sel_acc": 0.5620689655172414,
+    "P": 0.4751203852327448,
+    "R": 0.9579288025889967,
+    "F1": 0.6351931330472104,
+    "acc_by_type": {
+     "yes/no": 0.6923076923076923,
+     "number": 0.6,
+     "other": 0.5115689381933438,
+     "unanswerable": 0.970873786407767
+    }
+   },
+   {
+    "name": "Retake detector + LoRA VLM, forced answers (ours)",
+    "n": 1000,
+    "vqa_acc": 0.591,
+    "ci": [
+     0.562395,
+     0.6182025000000001
+    ],
+    "coverage": 0.599,
+    "acc_answerable": 0.487698986975398,
+    "acc_answerable_strict": 0.35672937771345875,
+    "false_abstain": 0.22286541244573083,
+    "sel_acc": 0.42320534223706174,
+    "P": 0.6159600997506235,
+    "R": 0.7993527508090615,
+    "F1": 0.695774647887324,
+    "acc_by_type": {
+     "yes/no": 0.7192307692307692,
+     "number": 0.4875,
+     "other": 0.4686212361331219,
+     "unanswerable": 0.8220064724919094
+    }
+   },
+   {
+    "name": "Oracle gating (upper bound)",
+    "n": 1000,
+    "vqa_acc": 0.5694,
+    "ci": [
+     0.541785,
+     0.59791
+    ],
+    "coverage": 0.691,
+    "acc_answerable": 0.3768451519536903,
+    "acc_answerable_strict": 0.3768451519536903,
+    "false_abstain": 0.0,
+    "sel_acc": 0.3768451519536903,
+    "P": 1.0,
+    "R": 1.0,
+    "F1": 1.0,
+    "acc_by_type": {
+     "yes/no": 0.698076923076923,
+     "number": 0.325,
+     "other": 0.3510301109350238,
+     "unanswerable": 1.0
+    }
+   }
+  ],
+  "paired_vs_always_answer": {
+   "Always abstain (trivial)": {
+    "diff": 0.22640000000000002,
+    "ci": [
+     0.1821,
+     0.2714
+    ]
+   },
+   "Prompt-only abstention": {
+    "diff": 0.12019999999999999,
+    "ci": [
+     0.09609499999999999,
+     0.1446
+    ]
+   },
+   "Answer-confidence (matched rate)": {
+    "diff": 0.25689999999999996,
+    "ci": [
+     0.23009249999999998,
+     0.28340499999999996
+    ]
+   },
+   "Retake detector + zero-shot VLM (ours)": {
+    "diff": 0.28590000000000004,
+    "ci": [
+     0.257795,
+     0.3158025
+    ]
+   },
+   "Detector + confidence, rank mean (matched rate)": {
+    "diff": 0.30860000000000004,
+    "ci": [
+     0.28029999999999994,
+     0.3375025
+    ]
+   },
+   "LoRA VLM (no detector)": {
+    "diff": 0.3639,
+    "ci": [
+     0.32918250000000004,
+     0.40109999999999996
+    ]
+   },
+   "Retake detector + LoRA VLM, LoRA may also abstain": {
+    "diff": 0.3815,
+    "ci": [
+     0.3472925,
+     0.4175
+    ]
+   },
+   "Retake detector + LoRA VLM, forced answers (ours)": {
+    "diff": 0.30889999999999995,
+    "ci": [
+     0.27520000000000006,
+     0.3427075
+    ]
+   },
+   "Oracle gating (upper bound)": {
+    "diff": 0.2873,
+    "ci": [
+     0.25989999999999996,
+     0.3144025
+    ]
+   }
+  },
+  "abstention_ap": {
+   "Abstain-prompt P(unans.)": 0.5662715324240567,
+   "VLM self-assessment": 0.44843151967902906,
+   "Answer confidence": 0.5470115678584861,
+   "Retake detector (ours)": 0.7672945504631589,
+   "Detector + confidence": 0.7573078971220901
+  },
+  "abstention_auc": {
+   "Abstain-prompt P(unans.)": 0.7638383469386799,
+   "VLM self-assessment": 0.6698587933247754,
+   "Answer confidence": 0.7506943176017122,
+   "Retake detector (ours)": 0.880717875224219,
+   "Detector + confidence": 0.8757464206932404
+  },
+  "ap_diff_detector_minus": {
+   "Abstain-prompt P(unans.)": {
+    "mean": 0.19830417354858693,
+    "ci": [
+     0.14013080232471542,
+     0.25311554666818087
+    ]
+   },
+   "VLM self-assessment": {
+    "mean": 0.3313381899255801,
+    "ci": [
+     0.25745486725405353,
+     0.4102447586255288
+    ]
+   },
+   "Answer confidence": {
+    "mean": 0.2199504533239032,
+    "ci": [
+     0.16183197749580272,
+     0.28362229502094705
+    ]
+   },
+   "Detector + confidence": {
+    "mean": 0.010510925686279012,
+    "ci": [
+     -0.0268645896002055,
+     0.04404334026083345
+    ]
+   }
+  }
+ },
+ "system_qwen25vl3b": {
+  "n": 4319,
+  "detector": "clip_img_q",
+  "tau": 0.26,
+  "matched_rate": 0.4042602454271822,
+  "rows": [
+   {
+    "name": "Always answer (zero-shot VLM)",
+    "n": 4319,
+    "vqa_acc": 0.42171799027552676,
+    "ci": [
+     0.4085644825191016,
+     0.435958555221116
+    ],
+    "coverage": 1.0,
+    "acc_answerable": 0.5223244717109747,
+    "acc_answerable_strict": 0.5223244717109747,
+    "false_abstain": 0.0,
+    "sel_acc": 0.42171799027552676,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "acc_by_type": {
+     "yes/no": 0.8564102564102564,
+     "number": 0.5375,
+     "other": 0.49784466740988476,
+     "unanswerable": 0.20859205776173284
+    }
+   },
+   {
+    "name": "Always abstain (trivial)",
+    "n": 4319,
+    "vqa_acc": 0.5212317666126419,
+    "ci": [
+     0.5072921972678861,
+     0.5349392220421394
+    ],
+    "coverage": 0.0,
+    "acc_answerable": 0.2952283571915474,
+    "acc_answerable_strict": 0.0,
+    "false_abstain": 1.0,
+    "sel_acc": NaN,
+    "P": 0.3206760824264876,
+    "R": 1.0,
+    "F1": 0.4856241234221599,
+    "acc_by_type": {
+     "yes/no": 0.3682051282051282,
+     "number": 0.3395833333333333,
+     "other": 0.28914901523597175,
+     "unanswerable": 1.0
+    }
+   },
+   {
+    "name": "Prompt-only abstention",
+    "n": 4319,
+    "vqa_acc": 0.6986802500578837,
+    "ci": [
+     0.686385158601528,
+     0.7112317666126418
+    ],
+    "coverage": 0.4964112062977541,
+    "acc_answerable": 0.5988752556237219,
+    "acc_answerable_strict": 0.42184730743012944,
+    "false_abstain": 0.3234492160872529,
+    "sel_acc": 0.5933768656716418,
+    "P": 0.5636781609195403,
+    "R": 0.8851985559566787,
+    "F1": 0.6887640449438203,
+    "acc_by_type": {
+     "yes/no": 0.802051282051282,
+     "number": 0.6229166666666667,
+     "other": 0.5837235228539576,
+     "unanswerable": 0.9101083032490975
+    }
+   },
+   {
+    "name": "VLM self-assessment (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.6098170872887243,
+    "ci": [
+     0.596943158138458,
+     0.6230852049085436
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.5282549420586231,
+    "acc_answerable_strict": 0.4043285616905249,
+    "false_abstain": 0.24267211997273347,
+    "sel_acc": 0.4804508356004664,
+    "P": 0.5922107674684994,
+    "R": 0.7465703971119133,
+    "F1": 0.6604918556371766,
+    "acc_by_type": {
+     "yes/no": 0.638974358974359,
+     "number": 0.6229166666666667,
+     "other": 0.518543292456336,
+     "unanswerable": 0.7825992779783394
+    }
+   },
+   {
+    "name": "Answer-confidence (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.6439916647372076,
+    "ci": [
+     0.6312103496179671,
+     0.65677471636953
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.5905589638718473,
+    "acc_answerable_strict": 0.4506134969325153,
+    "false_abstain": 0.3064076346284935,
+    "sel_acc": 0.5922269724057521,
+    "P": 0.48510882016036655,
+    "R": 0.6115523465703971,
+    "F1": 0.541041200894283,
+    "acc_by_type": {
+     "yes/no": 0.8374358974358975,
+     "number": 0.6354166666666666,
+     "other": 0.5718691936083241,
+     "unanswerable": 0.7571841155234658
+    }
+   },
+   {
+    "name": "Retake detector + zero-shot VLM (ours)",
+    "n": 4319,
+    "vqa_acc": 0.6472563093308636,
+    "ci": [
+     0.6342666126418152,
+     0.6604075017365131
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.5522835719154737,
+    "acc_answerable_strict": 0.42995910020449896,
+    "false_abstain": 0.20722563053851398,
+    "sel_acc": 0.5047026816945199,
+    "P": 0.6517754868270332,
+    "R": 0.8216606498194946,
+    "F1": 0.7269243053337592,
+    "acc_by_type": {
+     "yes/no": 0.7307692307692307,
+     "number": 0.6166666666666666,
+     "other": 0.5382014121144555,
+     "unanswerable": 0.8484476534296029
+    }
+   },
+   {
+    "name": "Detector + confidence, rank mean (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.6827043297059504,
+    "ci": [
+     0.669922435749016,
+     0.6947447325769853
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.596250852079073,
+    "acc_answerable_strict": 0.46601908657123386,
+    "false_abstain": 0.21642808452624404,
+    "sel_acc": 0.5656820831713952,
+    "P": 0.63631156930126,
+    "R": 0.8021660649819494,
+    "F1": 0.7096774193548387,
+    "acc_by_type": {
+     "yes/no": 0.8297435897435897,
+     "number": 0.6083333333333334,
+     "other": 0.5791155704199182,
+     "unanswerable": 0.8658483754512636
+    }
+   },
+   {
+    "name": "VLM P(unans.) + self-assessment, no detector (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.6511924056494559,
+    "ci": [
+     0.6388973141931003,
+     0.6641595276684418
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.5624403544648944,
+    "acc_answerable_strict": 0.43517382413087935,
+    "false_abstain": 0.21233810497614178,
+    "sel_acc": 0.511504080839487,
+    "P": 0.643184421534937,
+    "R": 0.8108303249097473,
+    "F1": 0.7173427020121368,
+    "acc_by_type": {
+     "yes/no": 0.725128205128205,
+     "number": 0.63125,
+     "other": 0.549424005945745,
+     "unanswerable": 0.8392057761732852
+    }
+   },
+   {
+    "name": "Detector + VLM P(unans.), rank mean (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.6685575364667747,
+    "ci": [
+     0.6554740680713128,
+     0.6816392683491549
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.5711656441717792,
+    "acc_answerable_strict": 0.44751192910702114,
+    "false_abstain": 0.19188820722563055,
+    "sel_acc": 0.5214535561601243,
+    "P": 0.6775486827033219,
+    "R": 0.8541516245487365,
+    "F1": 0.7556691152986267,
+    "acc_by_type": {
+     "yes/no": 0.7907692307692307,
+     "number": 0.6166666666666667,
+     "other": 0.5544407283537718,
+     "unanswerable": 0.8748736462093865
+    }
+   },
+   {
+    "name": "Oracle gating (upper bound)",
+    "n": 4319,
+    "vqa_acc": 0.6755035887937022,
+    "ci": [
+     0.6631378791386895,
+     0.6880533688353786
+    ],
+    "coverage": 0.6793239175735124,
+    "acc_answerable": 0.5223244717109747,
+    "acc_answerable_strict": 0.5223244717109747,
+    "false_abstain": 0.0,
+    "sel_acc": 0.5223244717109747,
+    "P": 1.0,
+    "R": 1.0,
+    "F1": 1.0,
+    "acc_by_type": {
+     "yes/no": 0.8564102564102564,
+     "number": 0.5375,
+     "other": 0.49784466740988476,
+     "unanswerable": 1.0
+    }
+   }
+  ],
+  "paired_vs_always_answer": {
+   "Always abstain (trivial)": {
+    "diff": 0.09951377633711507,
+    "ci": [
+     0.07695357721694836,
+     0.12216658948830743
+    ]
+   },
+   "Prompt-only abstention": {
+    "diff": 0.27696225978235706,
+    "ci": [
+     0.26179613336420465,
+     0.29203519333178973
+    ]
+   },
+   "VLM self-assessment (matched rate)": {
+    "diff": 0.18809909701319752,
+    "ci": [
+     0.1743192868719611,
+     0.20174114378328314
+    ]
+   },
+   "Answer-confidence (matched rate)": {
+    "diff": 0.22227367446168095,
+    "ci": [
+     0.20909932854827504,
+     0.23535598518175505
+    ]
+   },
+   "Retake detector + zero-shot VLM (ours)": {
+    "diff": 0.22553831905533692,
+    "ci": [
+     0.2120386663579532,
+     0.2389453577216948
+    ]
+   },
+   "Detector + confidence, rank mean (matched rate)": {
+    "diff": 0.26098633943042365,
+    "ci": [
+     0.24802037508682573,
+     0.2742307247047927
+    ]
+   },
+   "VLM P(unans.) + self-assessment, no detector (matched rate)": {
+    "diff": 0.22947441537392915,
+    "ci": [
+     0.21574149108589952,
+     0.24329879601759669
+    ]
+   },
+   "Detector + VLM P(unans.), rank mean (matched rate)": {
+    "diff": 0.24683954619124795,
+    "ci": [
+     0.23329416531604535,
+     0.2603617735586941
+    ]
+   },
+   "Oracle gating (upper bound)": {
+    "diff": 0.2537855985181755,
+    "ci": [
+     0.24077159064598289,
+     0.2664754572817782
+    ]
+   }
+  },
+  "abstention_ap": {
+   "Abstain-prompt P(unans.)": 0.7680264977750041,
+   "VLM self-assessment": 0.6725686563894813,
+   "Answer confidence": 0.5228871157736847,
+   "Retake detector (ours)": 0.8049358386919195,
+   "Detector + confidence": 0.7550824508520647,
+   "VLM P(unans.) + self-assess.": 0.7732898144253338,
+   "Detector + VLM P(unans.)": 0.8340449506097455
+  },
+  "abstention_auc": {
+   "Abstain-prompt P(unans.)": 0.8783538693618202,
+   "VLM self-assessment": 0.8292923252591919,
+   "Answer confidence": 0.7209366594562936,
+   "Retake detector (ours)": 0.8957114275800464,
+   "Detector + confidence": 0.8781067971916459,
+   "VLM P(unans.) + self-assess.": 0.8821619553153739,
+   "Detector + VLM P(unans.)": 0.9173911492055056
+  },
+  "ap_diff_detector_minus": {
+   "Abstain-prompt P(unans.)": {
+    "mean": 0.037227552112481556,
+    "ci": [
+     0.0180051030752909,
+     0.060425643998923806
+    ]
+   },
+   "VLM self-assessment": {
+    "mean": 0.13031033323265767,
+    "ci": [
+     0.10485039954062735,
+     0.15792464230029168
+    ]
+   },
+   "Answer confidence": {
+    "mean": 0.2822583453041132,
+    "ci": [
+     0.251508203997426,
+     0.31190619219731364
+    ]
+   },
+   "Detector + confidence": {
+    "mean": 0.04944811629096404,
+    "ci": [
+     0.03155923956088874,
+     0.06653092125869553
+    ]
+   },
+   "VLM P(unans.) + self-assess.": {
+    "mean": 0.03181151904858365,
+    "ci": [
+     0.011111210579402182,
+     0.052651649697780425
+    ]
+   },
+   "Detector + VLM P(unans.)": {
+    "mean": -0.029292101012046993,
+    "ci": [
+     -0.0396425453108355,
+     -0.01924606648352363
+    ]
+   }
+  }
+ },
+ "system_qwen3vl2b": {
+  "n": 4319,
+  "detector": "clip_img_q",
+  "tau": 0.26,
+  "matched_rate": 0.4042602454271822,
+  "rows": [
+   {
+    "name": "Always answer (zero-shot VLM)",
+    "n": 4319,
+    "vqa_acc": 0.3990970131974994,
+    "ci": [
+     0.38650034730261634,
+     0.4122487844408428
+    ],
+    "coverage": 1.0,
+    "acc_answerable": 0.519972733469666,
+    "acc_answerable_strict": 0.519972733469666,
+    "false_abstain": 0.0,
+    "sel_acc": 0.3990970131974994,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "acc_by_type": {
+     "yes/no": 0.8523076923076922,
+     "number": 0.6124999999999999,
+     "other": 0.49424005945745075,
+     "unanswerable": 0.14303249097472923
+    }
+   },
+   {
+    "name": "Always abstain (trivial)",
+    "n": 4319,
+    "vqa_acc": 0.5212317666126419,
+    "ci": [
+     0.5072921972678861,
+     0.5349392220421394
+    ],
+    "coverage": 0.0,
+    "acc_answerable": 0.2952283571915474,
+    "acc_answerable_strict": 0.0,
+    "false_abstain": 1.0,
+    "sel_acc": NaN,
+    "P": 0.3206760824264876,
+    "R": 1.0,
+    "F1": 0.4856241234221599,
+    "acc_by_type": {
+     "yes/no": 0.3682051282051282,
+     "number": 0.3395833333333333,
+     "other": 0.28914901523597175,
+     "unanswerable": 1.0
+    }
+   },
+   {
+    "name": "Prompt-only abstention",
+    "n": 4319,
+    "vqa_acc": 0.7014355174808984,
+    "ci": [
+     0.689066913637416,
+     0.7135465385505905
+    ],
+    "coverage": 0.49872655707339664,
+    "acc_answerable": 0.596387184730743,
+    "acc_answerable_strict": 0.4201772324471711,
+    "false_abstain": 0.3125426039536469,
+    "sel_acc": 0.5870473537604457,
+    "P": 0.5764434180138568,
+    "R": 0.9010830324909748,
+    "F1": 0.7030985915492958,
+    "acc_by_type": {
+     "yes/no": 0.7984615384615384,
+     "number": 0.6708333333333334,
+     "other": 0.5804162021553326,
+     "unanswerable": 0.9239711191335739
+    }
+   },
+   {
+    "name": "VLM self-assessment (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.6317666126418152,
+    "ci": [
+     0.6187068765918038,
+     0.6455232692752951
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.5414451261077028,
+    "acc_answerable_strict": 0.420961145194274,
+    "false_abstain": 0.21881390593047034,
+    "sel_acc": 0.49401476875242906,
+    "P": 0.6323024054982818,
+    "R": 0.7971119133574007,
+    "F1": 0.7052060044714148,
+    "acc_by_type": {
+     "yes/no": 0.6184615384615384,
+     "number": 0.6916666666666668,
+     "other": 0.5331846897064288,
+     "unanswerable": 0.8231046931407943
+    }
+   },
+   {
+    "name": "Answer-confidence (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.6352164852975226,
+    "ci": [
+     0.6221810604306554,
+     0.6476533919888863
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.5847307430129516,
+    "acc_answerable_strict": 0.4519086571233811,
+    "false_abstain": 0.2791411042944785,
+    "sel_acc": 0.5545277885736494,
+    "P": 0.5309278350515464,
+    "R": 0.6693140794223826,
+    "F1": 0.5921430852762695,
+    "acc_by_type": {
+     "yes/no": 0.8205128205128205,
+     "number": 0.7000000000000001,
+     "other": 0.5655890003716091,
+     "unanswerable": 0.7421660649819495
+    }
+   },
+   {
+    "name": "Retake detector + zero-shot VLM (ours)",
+    "n": 4319,
+    "vqa_acc": 0.6456124102801574,
+    "ci": [
+     0.6328774021764297,
+     0.6586478351470247
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.5522835719154738,
+    "acc_answerable_strict": 0.4299591002044989,
+    "false_abstain": 0.20722563053851398,
+    "sel_acc": 0.501943256898562,
+    "P": 0.6517754868270332,
+    "R": 0.8216606498194946,
+    "F1": 0.7269243053337592,
+    "acc_by_type": {
+     "yes/no": 0.7317948717948717,
+     "number": 0.7062499999999999,
+     "other": 0.53652917131178,
+     "unanswerable": 0.8433212996389892
+    }
+   },
+   {
+    "name": "Detector + confidence, rank mean (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.6851586015281315,
+    "ci": [
+     0.6728172030562629,
+     0.6972910395924983
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.60013633265167,
+    "acc_answerable_strict": 0.46646216768916154,
+    "false_abstain": 0.20722563053851398,
+    "sel_acc": 0.5553828216090168,
+    "P": 0.6517754868270332,
+    "R": 0.8216606498194946,
+    "F1": 0.7269243053337592,
+    "acc_by_type": {
+     "yes/no": 0.8425641025641026,
+     "number": 0.7395833333333334,
+     "other": 0.5800817539947974,
+     "unanswerable": 0.8652707581227438
+    }
+   },
+   {
+    "name": "VLM P(unans.) + self-assessment, no detector (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.6659643435980551,
+    "ci": [
+     0.6535309099328548,
+     0.6784921278073628
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.5733469665985003,
+    "acc_answerable_strict": 0.446455351056578,
+    "false_abstain": 0.19972733469665985,
+    "sel_acc": 0.5223474543334629,
+    "P": 0.6643757159221076,
+    "R": 0.8375451263537906,
+    "F1": 0.7409773235388055,
+    "acc_by_type": {
+     "yes/no": 0.6871794871794872,
+     "number": 0.6791666666666667,
+     "other": 0.5632107023411371,
+     "unanswerable": 0.8621660649819494
+    }
+   },
+   {
+    "name": "Detector + VLM P(unans.), rank mean (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.6814540402871034,
+    "ci": [
+     0.6688573743922205,
+     0.6935181755035887
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.5825494205862304,
+    "acc_answerable_strict": 0.45804362644853436,
+    "false_abstain": 0.18575323790047715,
+    "sel_acc": 0.5351340847260007,
+    "P": 0.6878579610538373,
+    "R": 0.8671480144404332,
+    "F1": 0.7671670392845735,
+    "acc_by_type": {
+     "yes/no": 0.7958974358974359,
+     "number": 0.71875,
+     "other": 0.564659977703456,
+     "unanswerable": 0.8909747292418773
+    }
+   },
+   {
+    "name": "Oracle gating (upper bound)",
+    "n": 4319,
+    "vqa_acc": 0.673905996758509,
+    "ci": [
+     0.6603600370456125,
+     0.6866410048622366
+    ],
+    "coverage": 0.6793239175735124,
+    "acc_answerable": 0.519972733469666,
+    "acc_answerable_strict": 0.519972733469666,
+    "false_abstain": 0.0,
+    "sel_acc": 0.519972733469666,
+    "P": 1.0,
+    "R": 1.0,
+    "F1": 1.0,
+    "acc_by_type": {
+     "yes/no": 0.8523076923076922,
+     "number": 0.6124999999999999,
+     "other": 0.49424005945745075,
+     "unanswerable": 1.0
+    }
+   }
+  ],
+  "paired_vs_always_answer": {
+   "Always abstain (trivial)": {
+    "diff": 0.12213475341514239,
+    "ci": [
+     0.09971636952998378,
+     0.14510361194721003
+    ]
+   },
+   "Prompt-only abstention": {
+    "diff": 0.302338504283399,
+    "ci": [
+     0.2873112989117852,
+     0.31764355174808984
+    ]
+   },
+   "VLM self-assessment (matched rate)": {
+    "diff": 0.2326695994443158,
+    "ci": [
+     0.2178050474646909,
+     0.24734950219958324
+    ]
+   },
+   "Answer-confidence (matched rate)": {
+    "diff": 0.23611947210002315,
+    "ci": [
+     0.22222678860847417,
+     0.250453229914332
+    ]
+   },
+   "Retake detector + zero-shot VLM (ours)": {
+    "diff": 0.24651539708265804,
+    "ci": [
+     0.23262329242880297,
+     0.2608016902060662
+    ]
+   },
+   "Detector + confidence, rank mean (matched rate)": {
+    "diff": 0.2860615883306321,
+    "ci": [
+     0.27262850196804816,
+     0.2998159296133365
+    ]
+   },
+   "VLM P(unans.) + self-assessment, no detector (matched rate)": {
+    "diff": 0.26686733040055566,
+    "ci": [
+     0.2527627923130354,
+     0.2804839083121093
+    ]
+   },
+   "Detector + VLM P(unans.), rank mean (matched rate)": {
+    "diff": 0.2823570270896041,
+    "ci": [
+     0.2692515628617736,
+     0.29592729798564477
+    ]
+   },
+   "Oracle gating (upper bound)": {
+    "diff": 0.2748089835610095,
+    "ci": [
+     0.26149398008798336,
+     0.28807652234313497
+    ]
+   }
+  },
+  "abstention_ap": {
+   "Abstain-prompt P(unans.)": 0.8063067421300467,
+   "VLM self-assessment": 0.7152878917409832,
+   "Answer confidence": 0.5990191332636486,
+   "Retake detector (ours)": 0.8049358386919195,
+   "Detector + confidence": 0.7967529725511314,
+   "VLM P(unans.) + self-assess.": 0.8177368491329525,
+   "Detector + VLM P(unans.)": 0.858461004587589
+  },
+  "abstention_auc": {
+   "Abstain-prompt P(unans.)": 0.8976501074173331,
+   "VLM self-assessment": 0.862016837328569,
+   "Answer confidence": 0.7606707369591912,
+   "Retake detector (ours)": 0.8957114275800464,
+   "Detector + confidence": 0.8933884816135486,
+   "VLM P(unans.) + self-assess.": 0.9022279560684026,
+   "Detector + VLM P(unans.)": 0.9286691078578302
+  },
+  "ap_diff_detector_minus": {
+   "Abstain-prompt P(unans.)": {
+    "mean": -0.0012871960991679594,
+    "ci": [
+     -0.02300907038901544,
+     0.019026006520352485
+    ]
+   },
+   "VLM self-assessment": {
+    "mean": 0.0885888554884512,
+    "ci": [
+     0.061138806560032295,
+     0.11406057248027957
+    ]
+   },
+   "Answer confidence": {
+    "mean": 0.20540205704997705,
+    "ci": [
+     0.17677922280541872,
+     0.237266495440412
+    ]
+   },
+   "Detector + confidence": {
+    "mean": 0.00795383489419923,
+    "ci": [
+     -0.008998631822124636,
+     0.02419995696055832
+    ]
+   },
+   "VLM P(unans.) + self-assess.": {
+    "mean": -0.012910375365273561,
+    "ci": [
+     -0.031809078482506636,
+     0.005553506684654704
+    ]
+   },
+   "Detector + VLM P(unans.)": {
+    "mean": -0.05381886271480838,
+    "ci": [
+     -0.06605452186851807,
+     -0.04206807524703488
+    ]
+   }
+  }
+ },
+ "system_qwen3vl8b": {
+  "n": 4319,
+  "detector": "clip_img_q",
+  "tau": 0.26,
+  "matched_rate": 0.4042602454271822,
+  "rows": [
+   {
+    "name": "Always answer (zero-shot VLM)",
+    "n": 4319,
+    "vqa_acc": 0.47781893956934474,
+    "ci": [
+     0.46448194026395,
+     0.4908323686038435
+    ],
+    "coverage": 1.0,
+    "acc_answerable": 0.5639400136332652,
+    "acc_answerable_strict": 0.5639400136332652,
+    "false_abstain": 0.0,
+    "sel_acc": 0.47781893956934474,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "acc_by_type": {
+     "yes/no": 0.8717948717948718,
+     "number": 0.5875,
+     "other": 0.5412114455592717,
+     "unanswerable": 0.2953790613718411
+    }
+   },
+   {
+    "name": "Always abstain (trivial)",
+    "n": 4319,
+    "vqa_acc": 0.5212317666126419,
+    "ci": [
+     0.5072921972678861,
+     0.5349392220421394
+    ],
+    "coverage": 0.0,
+    "acc_answerable": 0.2952283571915474,
+    "acc_answerable_strict": 0.0,
+    "false_abstain": 1.0,
+    "sel_acc": NaN,
+    "P": 0.3206760824264876,
+    "R": 1.0,
+    "F1": 0.4856241234221599,
+    "acc_by_type": {
+     "yes/no": 0.3682051282051282,
+     "number": 0.3395833333333333,
+     "other": 0.28914901523597175,
+     "unanswerable": 1.0
+    }
+   },
+   {
+    "name": "Prompt-only abstention",
+    "n": 4319,
+    "vqa_acc": 0.7292891873118778,
+    "ci": [
+     0.7179879601759667,
+     0.7408202130122713
+    ],
+    "coverage": 0.5116925214169947,
+    "acc_answerable": 0.6368098159509202,
+    "acc_answerable_strict": 0.46404226312201774,
+    "false_abstain": 0.2903885480572597,
+    "sel_acc": 0.6271040723981901,
+    "P": 0.5960170697012802,
+    "R": 0.9075812274368231,
+    "F1": 0.7195191757298226,
+    "acc_by_type": {
+     "yes/no": 0.757948717948718,
+     "number": 0.7020833333333334,
+     "other": 0.6268673355629878,
+     "unanswerable": 0.9251985559566788
+    }
+   },
+   {
+    "name": "VLM self-assessment (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.6758277379022922,
+    "ci": [
+     0.6628831905533688,
+     0.6887717064135216
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.5902862985685072,
+    "acc_answerable_strict": 0.46983640081799594,
+    "false_abstain": 0.20415814587593728,
+    "sel_acc": 0.5513019821220365,
+    "P": 0.656930126002291,
+    "R": 0.828158844765343,
+    "F1": 0.7326732673267325,
+    "acc_by_type": {
+     "yes/no": 0.6328205128205129,
+     "number": 0.6958333333333333,
+     "other": 0.5853214418431809,
+     "unanswerable": 0.8570397111913357
+    }
+   },
+   {
+    "name": "Answer-confidence (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.626580226904376,
+    "ci": [
+     0.6139366751562861,
+     0.6394784672377865
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.586196319018405,
+    "acc_answerable_strict": 0.45616905248807094,
+    "false_abstain": 0.3425357873210634,
+    "sel_acc": 0.6155071900505246,
+    "P": 0.42439862542955326,
+    "R": 0.5350180505415163,
+    "F1": 0.47333120408815077,
+    "acc_by_type": {
+     "yes/no": 0.8138461538461538,
+     "number": 0.6291666666666667,
+     "other": 0.5689334819769603,
+     "unanswerable": 0.7121299638989169
+    }
+   },
+   {
+    "name": "Retake detector + zero-shot VLM (ours)",
+    "n": 4319,
+    "vqa_acc": 0.6711507293354942,
+    "ci": [
+     0.658601528131512,
+     0.684073859689743
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.5830947511929107,
+    "acc_answerable_strict": 0.46077027948193594,
+    "false_abstain": 0.20722563053851398,
+    "sel_acc": 0.5448115040808394,
+    "P": 0.6517754868270332,
+    "R": 0.8216606498194946,
+    "F1": 0.7269243053337592,
+    "acc_by_type": {
+     "yes/no": 0.7389743589743589,
+     "number": 0.6895833333333333,
+     "other": 0.5698996655518395,
+     "unanswerable": 0.8576895306859207
+    }
+   },
+   {
+    "name": "Detector + confidence, rank mean (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.6920815003473026,
+    "ci": [
+     0.6804057652234313,
+     0.7045861310488539
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.6218473074301295,
+    "acc_answerable_strict": 0.49287661895023854,
+    "false_abstain": 0.23142467620995227,
+    "sel_acc": 0.5999611348620287,
+    "P": 0.6111111111111112,
+    "R": 0.7703971119133574,
+    "F1": 0.6815713829447462,
+    "acc_by_type": {
+     "yes/no": 0.8358974358974359,
+     "number": 0.6791666666666667,
+     "other": 0.6053140096618358,
+     "unanswerable": 0.8408664259927797
+    }
+   },
+   {
+    "name": "VLM P(unans.) + self-assessment, no detector (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.7002315350775643,
+    "ci": [
+     0.6884220884463997,
+     0.7126423940727019
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.6129175187457396,
+    "acc_answerable_strict": 0.4884117246080436,
+    "false_abstain": 0.1901840490797546,
+    "sel_acc": 0.5717061795569375,
+    "P": 0.6804123711340206,
+    "R": 0.8577617328519855,
+    "F1": 0.7588629830725008,
+    "acc_by_type": {
+     "yes/no": 0.722051282051282,
+     "number": 0.6958333333333333,
+     "other": 0.6035302861389817,
+     "unanswerable": 0.8851985559566787
+    }
+   },
+   {
+    "name": "Detector + VLM P(unans.), rank mean (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.7076406575596204,
+    "ci": [
+     0.6958780967816625,
+     0.7193349154896966
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.6177232447171097,
+    "acc_answerable_strict": 0.49393319700068167,
+    "false_abstain": 0.18064076346284935,
+    "sel_acc": 0.5740769529731831,
+    "P": 0.6964490263459335,
+    "R": 0.8779783393501805,
+    "F1": 0.776748642606196,
+    "acc_by_type": {
+     "yes/no": 0.7938461538461539,
+     "number": 0.7000000000000001,
+     "other": 0.6034931252322556,
+     "unanswerable": 0.8981227436823105
+    }
+   },
+   {
+    "name": "Oracle gating (upper bound)",
+    "n": 4319,
+    "vqa_acc": 0.7037740217642973,
+    "ci": [
+     0.6915240796480666,
+     0.7166259550821951
+    ],
+    "coverage": 0.6793239175735124,
+    "acc_answerable": 0.5639400136332652,
+    "acc_answerable_strict": 0.5639400136332652,
+    "false_abstain": 0.0,
+    "sel_acc": 0.5639400136332652,
+    "P": 1.0,
+    "R": 1.0,
+    "F1": 1.0,
+    "acc_by_type": {
+     "yes/no": 0.8717948717948718,
+     "number": 0.5875,
+     "other": 0.5412114455592717,
+     "unanswerable": 1.0
+    }
+   }
+  ],
+  "paired_vs_always_answer": {
+   "Always abstain (trivial)": {
+    "diff": 0.04341282704329706,
+    "ci": [
+     0.021252025931928684,
+     0.06529347071081268
+    ]
+   },
+   "Prompt-only abstention": {
+    "diff": 0.25147024774253296,
+    "ci": [
+     0.23739117851354483,
+     0.26566392683491546
+    ]
+   },
+   "VLM self-assessment (matched rate)": {
+    "diff": 0.19800879833294743,
+    "ci": [
+     0.18494848344524195,
+     0.2113463764760361
+    ]
+   },
+   "Answer-confidence (matched rate)": {
+    "diff": 0.14876128733503124,
+    "ci": [
+     0.13549316971521186,
+     0.1618667515628618
+    ]
+   },
+   "Retake detector + zero-shot VLM (ours)": {
+    "diff": 0.19333178976614956,
+    "ci": [
+     0.1800162074554295,
+     0.20636837230840469
+    ]
+   },
+   "Detector + confidence, rank mean (matched rate)": {
+    "diff": 0.21426256077795788,
+    "ci": [
+     0.20210639036814076,
+     0.2274837925445705
+    ]
+   },
+   "VLM P(unans.) + self-assessment, no detector (matched rate)": {
+    "diff": 0.22241259550821948,
+    "ci": [
+     0.21001794396851123,
+     0.2357519101643899
+    ]
+   },
+   "Detector + VLM P(unans.), rank mean (matched rate)": {
+    "diff": 0.22982171799027556,
+    "ci": [
+     0.2171081268812225,
+     0.2428351470247742
+    ]
+   },
+   "Oracle gating (upper bound)": {
+    "diff": 0.22595508219495253,
+    "ci": [
+     0.21433144246353322,
+     0.23799548506598753
+    ]
+   }
+  },
+  "abstention_ap": {
+   "Abstain-prompt P(unans.)": 0.8379285342354211,
+   "VLM self-assessment": 0.779715185035457,
+   "Answer confidence": 0.4312380485799537,
+   "Retake detector (ours)": 0.8049358386919195,
+   "Detector + confidence": 0.7235493995496596,
+   "VLM P(unans.) + self-assess.": 0.8418568253813002,
+   "Detector + VLM P(unans.)": 0.8708362817790944
+  },
+  "abstention_auc": {
+   "Abstain-prompt P(unans.)": 0.9123470871815316,
+   "VLM self-assessment": 0.891659222510145,
+   "Answer confidence": 0.6415227668145654,
+   "Retake detector (ours)": 0.8957114275800464,
+   "Detector + confidence": 0.8511092408436873,
+   "VLM P(unans.) + self-assess.": 0.9152522769275444,
+   "Detector + VLM P(unans.)": 0.9341344722277592
+  },
+  "ap_diff_detector_minus": {
+   "Abstain-prompt P(unans.)": {
+    "mean": -0.03311510117409805,
+    "ci": [
+     -0.05428351658853192,
+     -0.01523418100542768
+    ]
+   },
+   "VLM self-assessment": {
+    "mean": 0.02459718660328536,
+    "ci": [
+     0.001949520699066371,
+     0.0477441005727314
+    ]
+   },
+   "Answer confidence": {
+    "mean": 0.3720981009449151,
+    "ci": [
+     0.3453447783398067,
+     0.4024457514998166
+    ]
+   },
+   "Detector + confidence": {
+    "mean": 0.08108939856689666,
+    "ci": [
+     0.0593688661439572,
+     0.1026060522939834
+    ]
+   },
+   "VLM P(unans.) + self-assess.": {
+    "mean": -0.03736006009717628,
+    "ci": [
+     -0.05573405963291602,
+     -0.02008418707710012
+    ]
+   },
+   "Detector + VLM P(unans.)": {
+    "mean": -0.06596509825092574,
+    "ci": [
+     -0.07798819230653067,
+     -0.05427416492518319
+    ]
+   }
+  }
+ },
+ "system_qwen3vl4b": {
+  "n": 4319,
+  "detector": "clip_img_q",
+  "tau": 0.26,
+  "matched_rate": 0.4042602454271822,
+  "rows": [
+   {
+    "name": "Always answer (zero-shot VLM)",
+    "n": 4319,
+    "vqa_acc": 0.4110673767075712,
+    "ci": [
+     0.39791560546422783,
+     0.42394072702014357
+    ],
+    "coverage": 1.0,
+    "acc_answerable": 0.5338786639400137,
+    "acc_answerable_strict": 0.5338786639400137,
+    "false_abstain": 0.0,
+    "sel_acc": 0.4110673767075712,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "acc_by_type": {
+     "yes/no": 0.8897435897435897,
+     "number": 0.5208333333333334,
+     "other": 0.5083240431066518,
+     "unanswerable": 0.15090252707581228
+    }
+   },
+   {
+    "name": "Always abstain (trivial)",
+    "n": 4319,
+    "vqa_acc": 0.5212317666126419,
+    "ci": [
+     0.5072921972678861,
+     0.5349392220421394
+    ],
+    "coverage": 0.0,
+    "acc_answerable": 0.2952283571915474,
+    "acc_answerable_strict": 0.0,
+    "false_abstain": 1.0,
+    "sel_acc": NaN,
+    "P": 0.3206760824264876,
+    "R": 1.0,
+    "F1": 0.4856241234221599,
+    "acc_by_type": {
+     "yes/no": 0.3682051282051282,
+     "number": 0.3395833333333333,
+     "other": 0.28914901523597175,
+     "unanswerable": 1.0
+    }
+   },
+   {
+    "name": "Prompt-only abstention",
+    "n": 4319,
+    "vqa_acc": 0.706436675156286,
+    "ci": [
+     0.6942318823801805,
+     0.7178779810141236
+    ],
+    "coverage": 0.5547580458439454,
+    "acc_answerable": 0.6115882753919564,
+    "acc_answerable_strict": 0.4619972733469666,
+    "false_abstain": 0.23790047716428084,
+    "sel_acc": 0.578964941569282,
+    "P": 0.6370254810192407,
+    "R": 0.8844765342960289,
+    "F1": 0.7406287787182587,
+    "acc_by_type": {
+     "yes/no": 0.8071794871794872,
+     "number": 0.7104166666666666,
+     "other": 0.5956521739130435,
+     "unanswerable": 0.9073646209386282
+    }
+   },
+   {
+    "name": "VLM self-assessment (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.6589025237323454,
+    "ci": [
+     0.6461437832831674,
+     0.6714986107895345
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.5688139059304704,
+    "acc_answerable_strict": 0.4467961826857533,
+    "false_abstain": 0.20415814587593728,
+    "sel_acc": 0.5211037699183831,
+    "P": 0.656930126002291,
+    "R": 0.828158844765343,
+    "F1": 0.7326732673267325,
+    "acc_by_type": {
+     "yes/no": 0.6184615384615384,
+     "number": 0.6270833333333333,
+     "other": 0.5641768859160163,
+     "unanswerable": 0.8497472924187727
+    }
+   },
+   {
+    "name": "Answer-confidence (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.6085204908543644,
+    "ci": [
+     0.5957843250752488,
+     0.621373003009956
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.5695296523517382,
+    "acc_answerable_strict": 0.44543285616905254,
+    "false_abstain": 0.3115201090661213,
+    "sel_acc": 0.5565876408861251,
+    "P": 0.4765177548682703,
+    "R": 0.6007220216606498,
+    "F1": 0.5314595975726605,
+    "acc_by_type": {
+     "yes/no": 0.8533333333333332,
+     "number": 0.6083333333333333,
+     "other": 0.5482720178372352,
+     "unanswerable": 0.6911191335740071
+    }
+   },
+   {
+    "name": "Retake detector + zero-shot VLM (ours)",
+    "n": 4319,
+    "vqa_acc": 0.653160453808752,
+    "ci": [
+     0.6399149108589951,
+     0.6661518870108821
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.561622358554874,
+    "acc_answerable_strict": 0.43929788684389914,
+    "false_abstain": 0.20722563053851398,
+    "sel_acc": 0.5146132918771861,
+    "P": 0.6517754868270332,
+    "R": 0.8216606498194946,
+    "F1": 0.7269243053337592,
+    "acc_by_type": {
+     "yes/no": 0.7430769230769231,
+     "number": 0.6166666666666666,
+     "other": 0.5474916387959866,
+     "unanswerable": 0.8470758122743685
+    }
+   },
+   {
+    "name": "Detector + confidence, rank mean (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.6766381106737671,
+    "ci": [
+     0.6640420236165779,
+     0.6887722852512156
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.6037832310838446,
+    "acc_answerable_strict": 0.4695637355146557,
+    "false_abstain": 0.2334696659850034,
+    "sel_acc": 0.5703847648659153,
+    "P": 0.6076746849942726,
+    "R": 0.7660649819494585,
+    "F1": 0.6777387416160972,
+    "acc_by_type": {
+     "yes/no": 0.841025641025641,
+     "number": 0.6687499999999998,
+     "other": 0.5854329245633594,
+     "unanswerable": 0.8309747292418773
+    }
+   },
+   {
+    "name": "VLM P(unans.) + self-assessment, no detector (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.6796017596665894,
+    "ci": [
+     0.6670050937717064,
+     0.6918273905996758
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.5863667348329925,
+    "acc_answerable_strict": 0.4632924335378323,
+    "false_abstain": 0.19154737559645535,
+    "sel_acc": 0.5402642829382044,
+    "P": 0.6781214203894617,
+    "R": 0.8548736462093863,
+    "F1": 0.7563078888534015,
+    "acc_by_type": {
+     "yes/no": 0.6871794871794872,
+     "number": 0.6270833333333333,
+     "other": 0.5783351913786696,
+     "unanswerable": 0.8771119133574007
+    }
+   },
+   {
+    "name": "Detector + VLM P(unans.), rank mean (matched rate)",
+    "n": 4319,
+    "vqa_acc": 0.690252373234545,
+    "ci": [
+     0.6779567029404955,
+     0.7025480435285946
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.58640081799591,
+    "acc_answerable_strict": 0.4666666666666666,
+    "false_abstain": 0.1738241308793456,
+    "sel_acc": 0.5417411581811116,
+    "P": 0.7079037800687286,
+    "R": 0.8924187725631769,
+    "F1": 0.789524113701693,
+    "acc_by_type": {
+     "yes/no": 0.8020512820512821,
+     "number": 0.61875,
+     "other": 0.5701969528056484,
+     "unanswerable": 0.9102527075812274
+    }
+   },
+   {
+    "name": "LoRA VLM (no detector)",
+    "n": 4319,
+    "vqa_acc": 0.7643435980551053,
+    "ci": [
+     0.7535523269275294,
+     0.7752975225746701
+    ],
+    "coverage": 0.5241954156054642,
+    "acc_answerable": 0.6795160190865712,
+    "acc_answerable_strict": 0.5101908657123382,
+    "false_abstain": 0.2689161554192229,
+    "sel_acc": 0.6795053003533569,
+    "P": 0.6160583941605839,
+    "R": 0.9140794223826715,
+    "F1": 0.7360465116279069,
+    "acc_by_type": {
+     "yes/no": 0.8743589743589744,
+     "number": 0.7520833333333332,
+     "other": 0.6641025641025641,
+     "unanswerable": 0.944043321299639
+    }
+   },
+   {
+    "name": "Retake detector + LoRA VLM, LoRA may also abstain",
+    "n": 4319,
+    "vqa_acc": 0.7587172956702941,
+    "ci": [
+     0.7473686038434822,
+     0.7697152118545959
+    ],
+    "coverage": 0.44477888400092613,
+    "acc_answerable": 0.6561690524880708,
+    "acc_answerable_strict": 0.447102931152011,
+    "false_abstain": 0.3619631901840491,
+    "sel_acc": 0.6910463300364393,
+    "P": 0.5571309424520434,
+    "R": 0.9646209386281589,
+    "F1": 0.7063177372455725,
+    "acc_by_type": {
+     "yes/no": 0.7435897435897436,
+     "number": 0.7437499999999999,
+     "other": 0.6482720178372352,
+     "unanswerable": 0.9759566787003608
+    }
+   },
+   {
+    "name": "Retake detector + LoRA VLM, forced answers (ours)",
+    "n": 4319,
+    "vqa_acc": 0.6874044917805047,
+    "ci": [
+     0.6750862468163926,
+     0.6991682102338505
+    ],
+    "coverage": 0.5957397545728178,
+    "acc_answerable": 0.609270620313565,
+    "acc_answerable_strict": 0.4869461486025903,
+    "false_abstain": 0.20722563053851398,
+    "sel_acc": 0.5720948309366498,
+    "P": 0.6517754868270332,
+    "R": 0.8216606498194946,
+    "F1": 0.7269243053337592,
+    "acc_by_type": {
+     "yes/no": 0.7466666666666668,
+     "number": 0.6916666666666665,
+     "other": 0.5978446674098847,
+     "unanswerable": 0.8529241877256317
+    }
+   },
+   {
+    "name": "Oracle gating (upper bound)",
+    "n": 4319,
+    "vqa_acc": 0.6833526279231303,
+    "ci": [
+     0.6698987034035656,
+     0.6962294512618662
+    ],
+    "coverage": 0.6793239175735124,
+    "acc_answerable": 0.5338786639400137,
+    "acc_answerable_strict": 0.5338786639400137,
+    "false_abstain": 0.0,
+    "sel_acc": 0.5338786639400137,
+    "P": 1.0,
+    "R": 1.0,
+    "F1": 1.0,
+    "acc_by_type": {
+     "yes/no": 0.8897435897435897,
+     "number": 0.5208333333333334,
+     "other": 0.5083240431066518,
+     "unanswerable": 1.0
+    }
+   }
+  ],
+  "paired_vs_always_answer": {
+   "Always abstain (trivial)": {
+    "diff": 0.11016438990507062,
+    "ci": [
+     0.08751736513081733,
+     0.1334869182681176
+    ]
+   },
+   "Prompt-only abstention": {
+    "diff": 0.295369298448715,
+    "ci": [
+     0.2810824264876129,
+     0.30946978467237785
+    ]
+   },
+   "VLM self-assessment (matched rate)": {
+    "diff": 0.24783514702477427,
+    "ci": [
+     0.23417168326001386,
+     0.2616369529983792
+    ]
+   },
+   "Answer-confidence (matched rate)": {
+    "diff": 0.19745311414679323,
+    "ci": [
+     0.18393088677934705,
+     0.21139499884232457
+    ]
+   },
+   "Retake detector + zero-shot VLM (ours)": {
+    "diff": 0.2420930771011808,
+    "ci": [
+     0.22852106969205835,
+     0.25661437832831674
+    ]
+   },
+   "Detector + confidence, rank mean (matched rate)": {
+    "diff": 0.2655707339661959,
+    "ci": [
+     0.25144709423477657,
+     0.2797644130585784
+    ]
+   },
+   "VLM P(unans.) + self-assessment, no detector (matched rate)": {
+    "diff": 0.2685343829590183,
+    "ci": [
+     0.25480261634637646,
+     0.2825439916647372
+    ]
+   },
+   "Detector + VLM P(unans.), rank mean (matched rate)": {
+    "diff": 0.2791849965269738,
+    "ci": [
+     0.26635563787913863,
+     0.2932403334105117
+    ]
+   },
+   "LoRA VLM (no detector)": {
+    "diff": 0.35327622134753417,
+    "ci": [
+     0.3377865246584858,
+     0.36821139152581617
+    ]
+   },
+   "Retake detector + LoRA VLM, LoRA may also abstain": {
+    "diff": 0.34764991896272285,
+    "ci": [
+     0.331418731187775,
+     0.3637647603611947
+    ]
+   },
+   "Retake detector + LoRA VLM, forced answers (ours)": {
+    "diff": 0.27633711507293357,
+    "ci": [
+     0.2615640194489465,
+     0.2920357721694836
+    ]
+   },
+   "Oracle gating (upper bound)": {
+    "diff": 0.27228525121555913,
+    "ci": [
+     0.2595965501273443,
+     0.285394767307247
+    ]
+   }
+  },
+  "abstention_ap": {
+   "Abstain-prompt P(unans.)": 0.8364522941199223,
+   "VLM self-assessment": 0.7533951762878904,
+   "Answer confidence": 0.5196360185344548,
+   "Retake detector (ours)": 0.8049358386919195,
+   "Detector + confidence": 0.7576363194508308,
+   "VLM P(unans.) + self-assess.": 0.8265278997723258,
+   "Detector + VLM P(unans.)": 0.869261898564562
+  },
+  "abstention_auc": {
+   "Abstain-prompt P(unans.)": 0.9145357922428199,
+   "VLM self-assessment": 0.8872562192544031,
+   "Answer confidence": 0.6871422805942529,
+   "Retake detector (ours)": 0.8957114275800464,
+   "Detector + confidence": 0.8664355902047205,
+   "VLM P(unans.) + self-assess.": 0.9129379440347082,
+   "Detector + VLM P(unans.)": 0.9354749125773023
+  },
+  "ap_diff_detector_minus": {
+   "Abstain-prompt P(unans.)": {
+    "mean": -0.031657471748723895,
+    "ci": [
+     -0.05170129753675095,
+     -0.011593583720050891
+    ]
+   },
+   "VLM self-assessment": {
+    "mean": 0.05079698371261621,
+    "ci": [
+     0.025744088928461552,
+     0.07720421692096391
+    ]
+   },
+   "Answer confidence": {
+    "mean": 0.28428815033558635,
+    "ci": [
+     0.2534631550777862,
+     0.314314290397432
+    ]
+   },
+   "Detector + confidence": {
+    "mean": 0.047281118969685496,
+    "ci": [
+     0.029038025781914705,
+     0.06685725730292687
+    ]
+   },
+   "VLM P(unans.) + self-assess.": {
+    "mean": -0.021950900177248413,
+    "ci": [
+     -0.042688827610109156,
+     -0.0029252842795212887
+    ]
+   },
+   "Detector + VLM P(unans.)": {
+    "mean": -0.06429381239702707,
+    "ci": [
+     -0.07582642458649695,
+     -0.05304080848633689
+    ]
+   }
+  }
+ },
+ "cost": {
+  "Retake detector (CLIP ViT-B/16 + MLP)": {
+   "median_s": 0.2147430181503296,
+   "mean_s": 0.21267873644828797,
+   "p90_s": 0.23535470962524413,
+   "peak_gb": 1.606025216,
+   "n": 40,
+   "params_m": 149.620737
+  },
+  "SmolVLM-500M": {
+   "median_s": 1.339345932006836,
+   "mean_s": 1.3379443883895874,
+   "p90_s": 1.4505234241485596,
+   "peak_gb": 1.438541058,
+   "n": 40
+  },
+  "SmolVLM-2.2B (4-bit)": {
+   "median_s": 4.213249921798706,
+   "mean_s": 4.23068934082985,
+   "p90_s": 4.440346145629883,
+   "peak_gb": 2.048745992,
+   "n": 40
+  },
+  "SmolVLM-2.2B (4-bit) + LoRA": {
+   "median_s": 4.427489399909973,
+   "mean_s": 4.389775794744492,
+   "p90_s": 4.498660063743591,
+   "peak_gb": 2.121044858,
+   "n": 40
+  },
+  "Qwen2.5-VL-3B (4-bit)": {
+   "median_s": 10.780093550682068,
+   "mean_s": 10.631716912984848,
+   "p90_s": 11.325129461288453,
+   "peak_gb": 3.59132475,
+   "n": 40
+  }
+ }
+}
